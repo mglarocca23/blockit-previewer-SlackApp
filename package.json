@@ -1,0 +1,14 @@
+{
+  "name": "blockit-previewer-slackapp",
+  "version": "1.0.0",
+  "description": "Slack app that renders pasted Block Kit JSON as a live preview message.",
+  "main": "app.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "@slack/bolt": "^3.19.0",
+    "dotenv": "^16.4.5"
+  }
+}
